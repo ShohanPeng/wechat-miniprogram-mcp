@@ -1,0 +1,43 @@
+{
+  "name": "wechat-miniprogram-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for WeChat Mini Program automation via WeChat DevTools.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "smoke": "tsx scripts/smoke.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShohanPeng/wechat-miniprogram-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "wechat",
+    "miniprogram",
+    "automation",
+    "devtools"
+  ],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ShohanPeng/wechat-miniprogram-mcp/issues"
+  },
+  "homepage": "https://github.com/ShohanPeng/wechat-miniprogram-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "miniprogram-automator": "^0.12.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.1"
+  }
+}
